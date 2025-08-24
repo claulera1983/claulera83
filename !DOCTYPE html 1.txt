@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagina Mea</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background: #444;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    section:nth-child(even) {
+      background: #eee;
+    }
+
+    img {
+      max-width: 300px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Antet -->
+  <header>
+    <h1>Bun venit pe pagina mea!</h1>
+    <p>Un mic site de prezentare</p>
+  </header>
+
+  <!-- Meniu -->
+  <nav>
+    <a href="#despre">Despre</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Secțiuni -->
+  <section id="despre">
+    <h2>Despre mine</h2>
+    <p>Sunt pasionat de tehnologie și îmi place să creez site-uri web.</p>
+    <img src="https://picsum.photos/300/200" alt="Imagine random">
+  </section>
+
+  <section id="galerie">
+    <h2>Galerie</h2>
+    <p>Uite câteva imagini:</p>
+    <img src="https://picsum.photos/301/200" alt="Imagine 1">
+    <img src="https://picsum.photos/302/200" alt="Imagine 2">
+    <img src="https://picsum.photos/303/200" alt="Imagine 3">
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:exemplu@email.com">exemplu@email.com</a></p>
+  </section>
+
+  <!-- Subsol -->
+  <footer>
+    <p>&copy; 2025 Pagina Mea</p>
+  </footer>
+
+</body>
+</html>
